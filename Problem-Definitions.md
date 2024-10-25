@@ -1,1 +1,2 @@
-....
+PROBLEM DEFINATION 1.1:
+The monitor gimbal is a device used to mount a monitor in such a way that it can rotate or tilt smoothly in multiple direction. The goal of gimbal is to provide flexibility, ease of moment, enhance user comfort and optimize the viewing experience by enabling flexible positioning. The budget should be within 5000,and its color  should be black. The material of gimbal should be aluminium. The gimbal should be portable as it helps the user to carry it easily
