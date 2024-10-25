@@ -1,5 +1,4 @@
 1)Inspired by electrical toothbrush
-https://youtu.be/UxABxSADZ6U?feature=shared 
 
 2)PROJECT STABILIZER
 https://youtu.be/tXy-yhswWsE?feature=shared
