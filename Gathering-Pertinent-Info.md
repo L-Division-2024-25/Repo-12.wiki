@@ -1,6 +1,6 @@
 1)First Concept design
 https://youtu.be/UxABxSADZ6U?feature=shared
-Inspired by electrical toothbrush
+-Inspired by electrical toothbrush
 
 2)Second Concept design
 https://youtu.be/tXy-yhswWsE?feature=shared
