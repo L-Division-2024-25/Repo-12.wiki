@@ -1,23 +1,24 @@
 |sl.No|Questions|Answers|Objective|Function|Constraint|
 |-|-|-|-|-|-|
-|1|Budget should be under 5000Rs|Yes|-|-|Yes|
+|1|The budget of gimbal should be under 5000Rs|Yes|-|-|Yes|
 |2|Requirment of screen size 7inches|yes|-|-|yes|
-|3|do u need sensors|yes|yes|-|-|
-|4|portable|yes|-|yes|-|
-|5|weight of the machine upto 2kg|yes|-|-|yes|
+|3|should it be mannualy operated|yes|-|yes|-|
+|4|should it be portable|yes|-|yes|-|
+|5|should the material of the machine be light weight|yes|-|-|yes|
 |6|dimensions of the machine upto  7.7inches to 4.8inches|yes|-|-|yes|
-|7|material of the machine should be plastic|yes|-|-|yes|
-|8|should it include AI features|yes|yes|-|-|
-|9|should it be water proof|yes|-|yes|-|
-|10|stable shooting|yes|-|-|yes|
-|11|battery life upto 3 to 4 hours|yes|yes|-|-|
-|12|easy to handle|yes|yes|-|-|
-|13| should it be automatic|yes|-|-|yes|
-|14|should it consume less power|yes|-|-|yes|
-|15|should it have black colour|yes|-|-|yes|
-|16|should it have other compatible devices like phone,camera,tab|yes|yes|-|-|
-|17|should it have special features like led lighting|yes|yes|-|-|
-
+|7|should it include AI features|yes|yes|-|-|
+|8|should it be water proof|yes|-|yes|-|
+|9|should it have stable shooting|yes|-|-|yes|
+|10|battery life upto 3 to 4 hours|yes|yes|-|-|
+|11|easy to handle|yes|yes|-|-|
+|12| should it be automatic|yes|-|-|yes|
+|13|should it consume less power|yes|yes|-|-|
+|14|should it have black colour|yes|-|-|yes|
+|15|should it have other compatible devices like phone,camera,tab|yes|yes|-|-|
+|16|should it have special features like led lighting|yes|yes|-|-|
+|17|should it have height adjustment|yes|-|yes|-|
+|18|should it track a subject moving from one place to another|yes|-|yes|-|
+|19|should it have adjustable moving angles|yes|-|yes|-|
 
 PROBLEM DEFINATION 1.1:
 
