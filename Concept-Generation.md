@@ -17,6 +17,41 @@
 |7|Control type|![image](https://github.com/user-attachments/assets/76b2240b-d63f-48a2-b915-6401ae55151f)  app based|![image](https://github.com/user-attachments/assets/56c97815-5c26-45bb-a86a-a952a8bc0f0f)  joystick|![image](https://github.com/user-attachments/assets/da669ef4-5756-4f30-aa83-4d88681ffa18)  buttons|-|
 
 
+|sl.No|sub functions|concept 1|concept 2|concept 3|concept 4|
+|-|-|-|-|-|-|
+|1|Input system|buttons|USB|through apps|-|
+|2|Notify Status of Password|By sound|By flash|By vibration|-|
+|3|locking System|Manual Lock|Yaw lock|Center Lock|Rectract lock|
+|4|SENSORS|3D sensors|I R sensors|capasitive sensors|Touch sensors|
+|5|MECHANISM|Monitorization|Sled|Position sensors|Toothed belt pully|
+|6|TYPE OF DOOR|automatic |semi-automatic|manual|App based|
+|7|BATTERIES|solar battries|lithium battries|alkaline battries|Ni-Cd battries|
+
+
+|FUNCTION TREE|
+|-|
+|![image](https://github.com/user-attachments/assets/12f6c200-bf6a-4b0c-ac4c-e8d8698a7b85)|
+
+
+|GENERATED CONCEPTS|DESIGN 1|DESIGN 2|DESIGN 3|DESIGN 4|DESIGN 5|
+|-|-|-|-|-|-|
+|*|![image](https://github.com/user-attachments/assets/80b98fb9-6248-4317-a44d-a6414926768a)|![image](https://github.com/user-attachments/assets/8c68eb71-9fc7-4701-837f-0c5312a98d43)|![image](https://github.com/user-attachments/assets/2a6d99f8-1cdd-4a0c-8da0-b799f4931f3d)|![image](https://github.com/user-attachments/assets/4899d957-ea44-46ce-bf46-af25590506e7)|![image](https://github.com/user-attachments/assets/1eca5e88-dd3b-44b5-985e-d8a206a5f9e0)|
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
