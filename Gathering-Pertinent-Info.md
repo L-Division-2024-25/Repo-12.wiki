@@ -1,4 +1,4 @@
-1)Inspired by electrical toothbrush:
+1)INSPIRED BY ELECTRICAL TOOTHBRUSH:https://www.instructables.com/DIY-Brushless-Gimbal/
 
 2)PROJECT STABILIZER:
 https://youtu.be/tXy-yhswWsE?feature=shared
